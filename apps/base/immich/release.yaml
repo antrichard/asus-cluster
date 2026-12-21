@@ -18,7 +18,7 @@ spec:
 
             image:
               # renovate: datasource=docker depName=ghcr.io/immich-app/immich-server
-              tag: v3.4.2
+              tag: v3.4.3
 
             resources:
               requests:
